@@ -1,0 +1,12 @@
+name: trufi_core_mono
+environment:
+  sdk: ^3.9.0
+  flutter: ">=1.17.0"
+
+workspace:
+  - apps/trufi_core
+  - apps/example
+
+dev_dependencies:
+  melos: ^7.3.0
+  flutter_lints: ^5.0.0
